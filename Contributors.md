@@ -4,6 +4,7 @@
 
 
 - [Abhay Donga](https://github.com/AbhayDonga007)
+- [Akhand Pandey](https://github.com/pandeyakhand800-byte)
 - [Nandha Kumar](https://github.com/tnrock)
 - [Widdershins](https://github.com/Widdershins89)
 - [Steven Veal](https://github.com/DolphinBeans)
